@@ -1,0 +1,67 @@
+{
+  "dataset": {
+    "rows": 2000,
+    "features": 9,
+    "target": "default",
+    "target_rate": 0.1295,
+    "train_rows": 1500,
+    "test_rows": 500,
+    "synthetic": true
+  },
+  "models": {
+    "DecisionTree": {
+      "accuracy": 0.694,
+      "precision": 0.18571428571428572,
+      "recall": 0.4,
+      "f1": 0.25365853658536586,
+      "roc_auc": 0.5828824049513706,
+      "confusion_matrix": [
+        [
+          321,
+          114
+        ],
+        [
+          39,
+          26
+        ]
+      ]
+    },
+    "RandomForest": {
+      "accuracy": 0.77,
+      "precision": 0.23958333333333334,
+      "recall": 0.35384615384615387,
+      "f1": 0.2857142857142857,
+      "roc_auc": 0.6563041556145004,
+      "confusion_matrix": [
+        [
+          362,
+          73
+        ],
+        [
+          42,
+          23
+        ]
+      ]
+    },
+    "HistGradientBoosting": {
+      "accuracy": 0.858,
+      "precision": 0.2857142857142857,
+      "recall": 0.06153846153846154,
+      "f1": 0.10126582278481013,
+      "roc_auc": 0.6013793103448275,
+      "confusion_matrix": [
+        [
+          425,
+          10
+        ],
+        [
+          61,
+          4
+        ]
+      ]
+    }
+  },
+  "selected_model": "RandomForest",
+  "threshold": 0.5,
+  "random_state": 42
+}

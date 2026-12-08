@@ -1,0 +1,17 @@
+services:
+  flask-api:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+  streamlit-ui:
+    build: .
+    command: streamlit run streamlit_app/app.py --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://flask-api:5000
+    depends_on:
+      - flask-api

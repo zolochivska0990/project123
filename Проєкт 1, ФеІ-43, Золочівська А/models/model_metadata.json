@@ -1,0 +1,26 @@
+{
+  "trained_at": "2026-11-30T01:07:36.272972+00:00",
+  "model_type": "RandomForestRegressor",
+  "n_estimators": 250,
+  "random_state": 42,
+  "test_size": 0.2,
+  "features": [
+    "area_sqm",
+    "bedrooms",
+    "bathrooms",
+    "building_age",
+    "distance_center_km",
+    "floor",
+    "city",
+    "property_type"
+  ],
+  "target": "price",
+  "metrics": {
+    "mae": 14543.136120789235,
+    "rmse": 20574.639649831057,
+    "r2": 0.9456154872463871,
+    "train_rows": 960,
+    "test_rows": 240
+  },
+  "dataset": "C:\\Users\\anast\\OneDrive\\\u0420\u043e\u0431\u043e\u0447\u0438\u0439 \u0441\u0442\u0456\u043b\\4 \u043a\u0443\u0440\u0441\\\u043f\u0440\u043e\u0454\u043a\u0442\\app_ml_rest_api\\data\\properties.csv"
+}

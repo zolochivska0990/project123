@@ -1,0 +1,74 @@
+{
+  "pytest": {
+    "returncode": 0,
+    "output": "\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m.\u001b[0m\u001b[32m                                                                      [100%]\u001b[0m\n\u001b[32m\u001b[32m\u001b[1m3 passed\u001b[0m\u001b[32m in 1.28s\u001b[0m\u001b[0m\nSpreadsheet runtime warmup failed during python startup\nTraceback (most recent call last):\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py\", line 26, in warm_spreadsheet_runtime_on_startup\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py\", line 785, in warm_spreadsheet_runtime\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py\", line 718, in _warm_feature_flows\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py\", line 509, in _warm_drawing_and_image_flows\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py\", line 32861, in bring_to_front\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py\", line 764, in __call__\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py\", line 175, in call\nartifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection."
+  },
+  "api": {
+    "health_before": {
+      "status_code": 200,
+      "body": {
+        "status": "ok",
+        "model_available": false
+      }
+    },
+    "train": {
+      "status_code": 200,
+      "body": {
+        "status": "trained",
+        "trained_at": "2026-11-10T00:00:03.886709+00:00",
+        "model_type": "RandomForestRegressor",
+        "metrics": {
+          "mae": 14515.21652888315,
+          "rmse": 20260.346042794285,
+          "r2": 0.9472643280325677,
+          "train_rows": 960,
+          "test_rows": 240
+        },
+        "features": [
+          "area_sqm",
+          "bedrooms",
+          "bathrooms",
+          "building_age",
+          "distance_center_km",
+          "floor",
+          "city",
+          "property_type"
+        ]
+      }
+    },
+    "single": {
+      "status_code": 200,
+      "body": {
+        "predicted_price": 91006.33433214288,
+        "currency": "dataset currency units",
+        "model_type": "RandomForestRegressor"
+      }
+    },
+    "batch": {
+      "status_code": 200,
+      "body": {
+        "predictions": [
+          {
+            "predicted_price": 91006.3343321429,
+            "currency": "dataset currency units",
+            "model_type": "RandomForestRegressor"
+          },
+          {
+            "predicted_price": 151692.85751369045,
+            "currency": "dataset currency units",
+            "model_type": "RandomForestRegressor"
+          }
+        ],
+        "count": 2
+      }
+    },
+    "health_after": {
+      "status_code": 200,
+      "body": {
+        "status": "ok",
+        "model_available": true
+      }
+    },
+    "model_info_status": 200
+  }
+}
